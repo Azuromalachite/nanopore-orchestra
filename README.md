@@ -32,3 +32,15 @@ The report records the SHA-256 of the entire input. Use a fresh output folder fo
 - [ORCH-AUDIO01–04](docs/audio.md) describes the source, calibration, rendering and checks. [Measured results](examples/report.json) include both reads.
 
 [MIT license](LICENSE) · [Upstream example attribution](examples/NOTICE)
+
+## P1 · How much of a sound survives?
+
+Reversing either recording preserves its whole-clip magnitude spectrum perfectly. A 1% clock stretch of the synthetic four-note control preserves coarse band activity (0.983) but gives almost zero sample-by-sample similarity (−0.005). Keep both measurements when evaluating playback.
+
+```sh
+python fidelity.py examples/read1-1x.wav examples/read1-2x.wav
+python benchmark.py > output-p1.json
+python -m unittest -v
+```
+
+Use two mono WAVs with matching sample rates. See [ORCH-MET01–05](docs/metrics.md) for the controls and [ORCH-THEORY01–04](docs/theory.md) for conditional bounds. The [reference results](examples/p1.json) separate measured recording comparisons from synthetic tests. No listening study or molecular waveform reproduction is claimed.
