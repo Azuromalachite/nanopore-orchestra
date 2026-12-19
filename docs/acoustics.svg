@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 624" role="img">
+<title>Pitch persistence and sensitivity in ten reads</title>
+<rect width="1120" height="624" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#202E32">
+<text x="40" y="37" font-size="15" fill="#526267" font-weight="400">NANOPORE ORCHESTRA     /     ACOUSTICS</text>
+<path d="M40 53L1080 53" stroke="#C7CDC9"/>
+<text x="40" y="99" font-size="33" fill="#202E32" font-weight="700">How easily can a steady tone hide in the current?</text>
+<text x="40" y="136" font-size="17" fill="#202E32" font-weight="700">Read ID</text>
+<text x="175" y="136" font-size="17" fill="#202E32" font-weight="700">Original current</text>
+<text x="686" y="136" font-size="17" fill="#202E32" font-weight="700">Added 440 Hz tone</text>
+<text x="175" y="163" font-size="16" fill="#0072B2" font-weight="400">● Observed</text>
+<text x="312" y="163" font-size="16" fill="#D55E00" font-weight="400">│ 95th percentile of noise model</text>
+<text x="690" y="163" font-size="16" fill="#526267" font-weight="400">0.25×</text>
+<text x="820" y="163" font-size="16" fill="#526267" font-weight="400">0.50×</text>
+<text x="950" y="163" font-size="16" fill="#526267" font-weight="400">1.00×</text>
+<path d="M175 179L175 496" stroke="#C7CDC9"/>
+<text x="167" y="520" font-size="15" fill="#526267" font-weight="400">0%</text>
+<path d="M287 179L287 496" stroke="#C7CDC9"/>
+<text x="279" y="520" font-size="15" fill="#526267" font-weight="400">5%</text>
+<path d="M399 179L399 496" stroke="#C7CDC9"/>
+<text x="391" y="520" font-size="15" fill="#526267" font-weight="400">10%</text>
+<path d="M511 179L511 496" stroke="#C7CDC9"/>
+<text x="503" y="520" font-size="15" fill="#526267" font-weight="400">15%</text>
+<path d="M623 179L623 496" stroke="#C7CDC9"/>
+<text x="615" y="520" font-size="15" fill="#526267" font-weight="400">20%</text>
+<text x="40" y="199" font-size="16" fill="#202E32" font-weight="400">01ec3306</text>
+<path d="M258.416704 193L518.4450879999999 193" stroke="#C7CDC9"/>
+<circle cx="258.42" cy="193" r="5.5" fill="#0072B2"/>
+<path d="M518.45 185v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="199" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="199" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="959" y="199" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="231" font-size="16" fill="#202E32" font-weight="400">020b9397</text>
+<path d="M341.39772800000003 225L473.57340800000003 225" stroke="#C7CDC9"/>
+<circle cx="341.40" cy="225" r="5.5" fill="#0072B2"/>
+<path d="M473.57 217v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="231" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="231" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="959" y="231" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="263" font-size="16" fill="#202E32" font-weight="400">0035aaf9</text>
+<path d="M335.709472 257L543.354112 257" stroke="#C7CDC9"/>
+<circle cx="335.71" cy="257" r="5.5" fill="#0072B2"/>
+<path d="M543.35 249v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="263" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="263" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="959" y="263" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="295" font-size="16" fill="#202E32" font-weight="400">004b51ae</text>
+<path d="M375.701536 289L458.512768 289" stroke="#C7CDC9"/>
+<circle cx="375.70" cy="289" r="5.5" fill="#0072B2"/>
+<path d="M458.51 281v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="295" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="295" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="959" y="295" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="327" font-size="16" fill="#202E32" font-weight="400">008868ec</text>
+<path d="M333.994976 321L413.923776 321" stroke="#C7CDC9"/>
+<circle cx="333.99" cy="321" r="5.5" fill="#0072B2"/>
+<path d="M413.92 313v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="327" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="327" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="959" y="327" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="359" font-size="16" fill="#202E32" font-weight="400">009b1dad</text>
+<path d="M338.821056 353L442.572032 353" stroke="#C7CDC9"/>
+<circle cx="338.82" cy="353" r="5.5" fill="#0072B2"/>
+<path d="M442.57 345v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="359" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="359" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="959" y="359" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="391" font-size="16" fill="#202E32" font-weight="400">000a0b21</text>
+<path d="M373.546208 385L423.27689599999997 385" stroke="#C7CDC9"/>
+<circle cx="373.55" cy="385" r="5.5" fill="#0072B2"/>
+<path d="M423.28 377v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="391" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="391" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="959" y="391" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="423" font-size="16" fill="#202E32" font-weight="400">000a3ae6</text>
+<path d="M386.660064 417L478.091264 417" stroke="#C7CDC9"/>
+<circle cx="386.66" cy="417" r="5.5" fill="#0072B2"/>
+<path d="M478.09 409v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="423" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="423" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="959" y="423" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="455" font-size="16" fill="#202E32" font-weight="400">0013515e</text>
+<path d="M357.422912 449L463.194368 449" stroke="#C7CDC9"/>
+<circle cx="357.42" cy="449" r="5.5" fill="#0072B2"/>
+<path d="M463.19 441v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="455" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="455" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="959" y="455" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="40" y="487" font-size="16" fill="#202E32" font-weight="400">002f7800</text>
+<path d="M343.36377600000003 481L533.09312 481" stroke="#C7CDC9"/>
+<circle cx="343.36" cy="481" r="5.5" fill="#0072B2"/>
+<path d="M533.09 473v16" stroke="#D55E00" stroke-width="3"/>
+<text x="699" y="487" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="829" y="487" font-size="17" fill="#526267" font-weight="700">–</text>
+<text x="959" y="487" font-size="17" fill="#0072B2" font-weight="700">Yes</text>
+<text x="175" y="549" font-size="16" fill="#202E32" font-weight="400">Power fraction in the weakest quarter-second</text>
+<text x="686" y="549" font-size="16" fill="#202E32" font-weight="400">Tone RMS relative to background</text>
+<path d="M40 567L1080 567" stroke="#C7CDC9"/>
+<text x="40" y="598" font-size="16" fill="#526267" font-weight="400">Yes = 440 Hz recovered with Holm-adjusted p ≤ 0.05. A dash indicates this test did not detect the added tone.</text>
+</g></svg>
