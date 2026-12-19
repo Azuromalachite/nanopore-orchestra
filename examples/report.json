@@ -1,0 +1,52 @@
+{
+  "source_sha256": "04bf8e6c27ebe64ea40fbbb3af25d2d93001103d09c089dd9a7b5c59b7a4a9bb",
+  "wav_hz": 16000,
+  "reads": [
+    {
+      "read_id": "01ec3306-6728-493a-9ca2-86871a583c66",
+      "samples": 5908,
+      "sample_hz": 4000,
+      "seconds": 1.477,
+      "nyquist_hz": 2000.0,
+      "mean_pa": 127.0539,
+      "ac_rms_pa": 12.2191,
+      "step_rms_pa": 4.4397,
+      "fraction_above_500hz": 0.053844,
+      "audio": [
+        {
+          "file": "read1-1x.wav",
+          "frames": 23632,
+          "speed": 1
+        },
+        {
+          "file": "read1-2x.wav",
+          "frames": 11816,
+          "speed": 2
+        }
+      ]
+    },
+    {
+      "read_id": "020b9397-0681-4ce8-b82d-0f6c83655518",
+      "samples": 9048,
+      "sample_hz": 4000,
+      "seconds": 2.262,
+      "nyquist_hz": 2000.0,
+      "mean_pa": 61.3322,
+      "ac_rms_pa": 26.3496,
+      "step_rms_pa": 4.143,
+      "fraction_above_500hz": 0.031618,
+      "audio": [
+        {
+          "file": "read2-1x.wav",
+          "frames": 36192,
+          "speed": 1
+        },
+        {
+          "file": "read2-2x.wav",
+          "frames": 18096,
+          "speed": 2
+        }
+      ]
+    }
+  ]
+}
