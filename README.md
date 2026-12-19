@@ -1,0 +1,34 @@
+# Nanopore Orchestra
+
+Can the electrical current measured as DNA passes through a nanopore reproduce a chosen sound?
+
+Start by listening to two public genomic DNA recordings. Each clip follows the measured current directly. There is no basecalling, note assignment or synthesizer. Start at low volume.
+
+| Recording | Original timing | Double speed |
+| --- | --- | --- |
+| 1 | [1.477 s](examples/read1-1x.wav) | [0.739 s](examples/read1-2x.wav) |
+| 2 | [2.262 s](examples/read2-1x.wav) | [1.131 s](examples/read2-2x.wav) |
+
+The clips demonstrate offline audification. Reproducing a chosen waveform and performing live remain open questions.
+
+## Reproduce the clips
+
+Use Python 3.10+ in an isolated environment. Tested with Python 3.12, NumPy 2.3.5 and SciPy 1.17.0.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest -v
+curl -fL https://raw.githubusercontent.com/hasindu2008/slow5tools/8341d93b175cace57f8a6bae6049af6b87630e0c/test/data/raw/s2f/a.slow5 -o sample.slow5
+python orchestra.py sample.slow5 output --limit 2
+diff examples/report.json output/report.json
+```
+
+The report records the SHA-256 of the entire input. Use a fresh output folder for each run. Existing files with matching names will be replaced. The reader supports uncompressed ASCII SLOW5 with integer sample rates up to 16 kHz. It processes one read at a time and hashes the file before rendering.
+
+## P0 research record
+
+- [ORCH-LIT01–05](docs/prior-art.md) covers sound, intentional current shapes, related patents and the scope of the research question.
+- [ORCH-PHYS01–04](docs/physics.md) examines bandwidth, timing uncertainty, noise and limits on interpretation.
+- [ORCH-AUDIO01–04](docs/audio.md) describes the source, calibration, rendering and checks. [Measured results](examples/report.json) include both reads.
+
+[MIT license](LICENSE) · [Upstream example attribution](examples/NOTICE)
