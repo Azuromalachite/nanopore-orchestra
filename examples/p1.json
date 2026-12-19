@@ -1,0 +1,157 @@
+{
+  "comparisons": {
+    "identity": {
+      "duration_ratio": 1.0,
+      "waveform": 1.0,
+      "spectrum": 1.0,
+      "envelope": 1.0,
+      "timed_bands": 1.0,
+      "best_lag_ms": 0.0,
+      "best_lag_waveform": 1.0
+    },
+    "inverted": {
+      "duration_ratio": 1.0,
+      "waveform": -1.0,
+      "spectrum": 1.0,
+      "envelope": 1.0,
+      "timed_bands": 1.0,
+      "best_lag_ms": -1.125,
+      "best_lag_waveform": 0.595374
+    },
+    "reversed": {
+      "duration_ratio": 1.0,
+      "waveform": -0.496057,
+      "spectrum": 1.0,
+      "envelope": 1.0,
+      "timed_bands": 0.5,
+      "best_lag_ms": -1.625,
+      "best_lag_waveform": 0.495312
+    },
+    "delayed_10ms": {
+      "duration_ratio": 1.0,
+      "waveform": 0.028349,
+      "spectrum": 0.996498,
+      "envelope": 0.999737,
+      "timed_bands": 0.982884,
+      "best_lag_ms": 10.0,
+      "best_lag_waveform": 0.995032
+    },
+    "stretch_1pct": {
+      "duration_ratio": 1.01,
+      "waveform": -0.005037,
+      "spectrum": 0.273286,
+      "envelope": 0.995119,
+      "timed_bands": 0.982731,
+      "best_lag_ms": 48.625,
+      "best_lag_waveform": 0.108511
+    },
+    "double_speed": {
+      "duration_ratio": 0.5,
+      "waveform": 0.176777,
+      "spectrum": 0.527953,
+      "envelope": 0.707107,
+      "timed_bands": 0.194585,
+      "best_lag_ms": 26.5625,
+      "best_lag_waveform": 0.176777
+    },
+    "noise": {
+      "duration_ratio": 1.0,
+      "waveform": -0.002771,
+      "spectrum": 0.090063,
+      "envelope": 0.999827,
+      "timed_bands": 0.245048,
+      "best_lag_ms": 23.8125,
+      "best_lag_waveform": 0.014774
+    },
+    "read1_reversed": {
+      "duration_ratio": 1.0,
+      "waveform": 0.040295,
+      "spectrum": 1.0,
+      "envelope": 0.949243,
+      "timed_bands": 0.93605,
+      "best_lag_ms": -49.9375,
+      "best_lag_waveform": 0.088307
+    },
+    "read1_double_speed": {
+      "duration_ratio": 0.5,
+      "waveform": -0.010056,
+      "spectrum": 0.749781,
+      "envelope": 0.658956,
+      "timed_bands": 0.621914,
+      "best_lag_ms": 20.6875,
+      "best_lag_waveform": 0.08178
+    },
+    "read2_reversed": {
+      "duration_ratio": 1.0,
+      "waveform": -0.062377,
+      "spectrum": 1.0,
+      "envelope": 0.411198,
+      "timed_bands": 0.403239,
+      "best_lag_ms": 39.9375,
+      "best_lag_waveform": -0.025846
+    },
+    "read2_double_speed": {
+      "duration_ratio": 0.5,
+      "waveform": 0.020558,
+      "spectrum": 0.884564,
+      "envelope": 0.32654,
+      "timed_bands": 0.301156,
+      "best_lag_ms": -26.4375,
+      "best_lag_waveform": 0.041119
+    }
+  },
+  "retained_energy": {
+    "motif": {
+      "below_2000hz": 0.999984,
+      "blocks_400hz": 0.037254,
+      "blocks_800hz": 0.309657
+    },
+    "mixed_440_2600": {
+      "below_2000hz": 0.5,
+      "blocks_400hz": 0.006001,
+      "blocks_800hz": 0.1664
+    },
+    "tone_100": {
+      "below_2000hz": 1.0,
+      "blocks_400hz": 0.810674,
+      "blocks_800hz": 0.949763
+    },
+    "tone_440": {
+      "below_2000hz": 1.0,
+      "blocks_400hz": 0.008016,
+      "blocks_800hz": 0.327564
+    },
+    "tone_1000": {
+      "below_2000hz": 1.0,
+      "blocks_400hz": 0.031593,
+      "blocks_800hz": 0.032843
+    },
+    "tone_2600": {
+      "below_2000hz": 0.0,
+      "blocks_400hz": 0.003986,
+      "blocks_800hz": 0.005236
+    }
+  },
+  "jitter_250us": {
+    "100": {
+      "expected": 0.987739,
+      "simulated": 0.98779,
+      "standard_error": 5.4e-05
+    },
+    "440": {
+      "expected": 0.787537,
+      "simulated": 0.788606,
+      "standard_error": 0.000846
+    },
+    "1000": {
+      "expected": 0.291213,
+      "simulated": 0.294387,
+      "standard_error": 0.002045
+    },
+    "2000": {
+      "expected": 0.007192,
+      "simulated": 0.006622,
+      "standard_error": 0.00224
+    }
+  }
+}
