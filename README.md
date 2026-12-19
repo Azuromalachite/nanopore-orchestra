@@ -2,6 +2,16 @@
 
 Can the electrical current measured as DNA passes through a nanopore reproduce a chosen sound?
 
+## Play the instrument
+
+Download [Nanopore-Orchestra.html](Nanopore-Orchestra.html) using GitHub’s **Download raw file** button and open it in a desktop browser. The guide includes the recordings and runs offline. Start at low volume.
+
+- **Piano** · Play the white keys with `A S D F G H J K` and the black keys with `W E T Y U`. Use `Z` and `X` to shift octaves. Press `Esc` to stop. Try `A D G H · G D S A`.
+- **Time Laboratory** · Compare tape speed and the phase vocoder at 4× duration, then try granular playback or the wavetable. Click a plot to seek and use **Save WAV** to export.
+- **[One-Second-in-a-Pore.wav](examples/One-Second-in-a-Pore.wav)** · Hear the complete three-minute composition without running the guide. One second of read `01ec3306` shapes the texture and dynamics. Software supplies the score. The 400-base illustration assumes 400 bases/s. The excerpt’s base count is unknown.
+
+## Original current recordings
+
 Start by listening to two public genomic DNA recordings. Each clip follows the measured current directly. There is no basecalling, note assignment or synthesizer. Start at low volume.
 
 | Recording | Original timing | Double speed |
