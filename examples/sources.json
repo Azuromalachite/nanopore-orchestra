@@ -1,0 +1,25 @@
+{
+  "commit": "8341d93b175cace57f8a6bae6049af6b87630e0c",
+  "files": [
+    {
+      "path": "test/data/raw/s2f/a.slow5",
+      "sha256": "04bf8e6c27ebe64ea40fbbb3af25d2d93001103d09c089dd9a7b5c59b7a4a9bb"
+    },
+    {
+      "path": "test/data/exp/f2s/end_reason_fast5/end_reason1.slow5",
+      "sha256": "32e289902457174b0fe50c9bfe4198c94d96fe495c5d06411cdba1fa4c9244dc"
+    },
+    {
+      "path": "test/data/exp/f2s/various_versions/compress_fast5.slow5",
+      "sha256": "db1075e96b630e0b2b95ce495dc454df2503f6ed9020d7febf7ed5c8bfb11267"
+    },
+    {
+      "path": "test/data/exp/f2s/various_versions/multi_fast5_v1.0.slow5",
+      "sha256": "1918bba5a581b74be46970d1ca4a837dd0dd6d5f1d02ced517116914f000fff7"
+    },
+    {
+      "path": "test/data/exp/f2s/various_versions/multi_fast5_v2.2_basecalled.slow5",
+      "sha256": "1da2fc6669627ad00e77ea9b506c38164b777fe004e8cd9ad4f15e5a25c2930d"
+    }
+  ]
+}
