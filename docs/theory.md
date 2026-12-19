@@ -41,3 +41,5 @@ E[\cos(2\pi f\varepsilon)] = \exp(-2\pi^2 f^2\sigma^2).
 At an illustrative σ of 250 microseconds, the expected component is 0.988 at 100 Hz, 0.788 at 440 Hz and 0.291 at 1 kHz. [The benchmark](../benchmark.py) checks each frequency with 100,000 independent draws and reports Monte Carlo standard errors in [p1.json](../examples/p1.json). The test allows five standard errors. This is an ensemble phase calculation. It does not simulate a monotonic motor trajectory or infer a dwell distribution from two unrelated recordings.
 
 For a later reproduction claim, measure repeatability on the original clock first. Report any clock-adjusted result separately. Choose waveform fidelity or musical recognition as the primary question before examining scores.
+
+See the [finite-window derivation](phase.md) for the effect of fixed starting phase in these benchmarks.

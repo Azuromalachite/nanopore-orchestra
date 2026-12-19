@@ -1,0 +1,72 @@
+{
+  "rate": 16000,
+  "width": 40,
+  "blocks": 400,
+  "phases_checked": 32,
+  "rows": [
+    {
+      "hz": 100,
+      "continuous_mean": 0.8105694691,
+      "discrete_mean": 0.8106736438,
+      "continuous_fixed": 0.8105694691,
+      "discrete_fixed": 0.8106736438,
+      "max_absolute_error": 3.33e-16
+    },
+    {
+      "hz": 200,
+      "continuous_mean": 0.4052847346,
+      "discrete_mean": 0.4054931322,
+      "continuous_fixed": 0.8105694691,
+      "discrete_fixed": 0.8097362643,
+      "max_absolute_error": 2.58e-14
+    },
+    {
+      "hz": 400,
+      "continuous_mean": 0.0,
+      "discrete_mean": 0.0,
+      "continuous_fixed": 0.0,
+      "discrete_fixed": 0.0,
+      "max_absolute_error": 6.16e-29
+    },
+    {
+      "hz": 440,
+      "continuous_mean": 0.0079961257,
+      "discrete_mean": 0.0080160495,
+      "continuous_fixed": 0.0079961257,
+      "discrete_fixed": 0.0080160495,
+      "max_absolute_error": 3.5e-16
+    },
+    {
+      "hz": 999.75,
+      "continuous_mean": 0.0162194356,
+      "discrete_mean": 0.0164293836,
+      "continuous_fixed": 0.0162194356,
+      "discrete_fixed": 0.0124285092,
+      "max_absolute_error": 3.01e-15
+    },
+    {
+      "hz": 1000,
+      "continuous_mean": 0.0162113894,
+      "discrete_mean": 0.016421339,
+      "continuous_fixed": 0.0324227788,
+      "discrete_fixed": 0.031592678,
+      "max_absolute_error": 6.86e-15
+    },
+    {
+      "hz": 1001,
+      "continuous_mean": 0.0161780172,
+      "discrete_mean": 0.0163879571,
+      "continuous_fixed": 0.0161780172,
+      "discrete_fixed": 0.0163879571,
+      "max_absolute_error": 3.32e-15
+    },
+    {
+      "hz": 2600,
+      "continuous_mean": 0.0023981345,
+      "discrete_mean": 0.0026177932,
+      "continuous_fixed": 0.004796269,
+      "discrete_fixed": 0.0039855864,
+      "max_absolute_error": 5.32e-15
+    }
+  ]
+}

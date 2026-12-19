@@ -44,3 +44,15 @@ python -m unittest -v
 ```
 
 Use two mono WAVs with matching sample rates. See [ORCH-MET01–05](docs/metrics.md) for the controls and [ORCH-THEORY01–04](docs/theory.md) for conditional bounds. The [reference results](examples/p1.json) separate measured recording comparisons from synthetic tests. No listening study or molecular waveform reproduction is claimed.
+
+## Fixed-phase theory and ten public recordings
+
+At 1 kHz the zero-phase calculation predicts **3.159%** retained energy, matching P1. Averaging energies over starting phase gives **1.642%**. See the [literature](docs/classical-baseline.md), [derivation](docs/phase.md) and [recording audit](docs/recordings.md).
+
+```sh
+python phase.py
+python recordings.py .orch-cache --download
+ORCH_CACHE=.orch-cache python -m unittest -v
+```
+
+The download is opt-in. Omit the flag to use verified files already in the cache. Without ORCH_CACHE the test suite skips only the raw-source replay.
