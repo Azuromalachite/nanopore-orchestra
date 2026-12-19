@@ -66,3 +66,9 @@ ORCH_CACHE=.orch-cache python -m unittest -v
 ```
 
 The download is opt-in. Omit the flag to use verified files already in the cache. Without ORCH_CACHE the test suite skips only the raw-source replay.
+
+## Does the sound identify a read?
+
+[Listen to ten pairs at the same imposed pitch](examples/paired-notes.wav) · [See the acoustic audit and reproduction steps](docs/acoustics.md)
+
+The ten public recordings showed no stable spectral line above the fitted noise controls. The test recovered a strong added 440 Hz tone in all ten reads and missed weaker tones. Pooling short fragments made even unrelated reads spectrally similar. These are comparisons between halves of existing recordings, without known matched replicates.
